@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+
+}
+
+body{
+  overflow-x: hidden;
+}
+
+.btn{
+  border-radius: 30px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: 0;
+  outline: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  
+ 
+}
+
+.btn:hover {
+  background-color: #bfbbbb;
+  color: #f4eeee;
+}
+
+@media (max-width: 520px) {
+  .btn{
+    font-size: 15px;
+    padding: 10px 16px;
+  }
+}
+

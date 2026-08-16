@@ -1,0 +1,62 @@
+.programs{
+    margin: 90px auto;
+    display: flex;
+    width: 90%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    
+}
+ .program{
+    flex-basis: 31%;
+    position: relative;
+    overflow: hidden;
+  
+ }
+.program img{
+        width: 100%;
+        border-radius: 10px;
+        display: block;
+      
+}
+
+.caption{
+    border-radius: 10px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    top: 0;
+    background: rgba(0, 15, 152, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    cursor: pointer;
+    opacity: 0;
+    padding-top: 70%;
+    transition: 0.3s ;
+
+}
+.caption img{
+    width: 60px;
+    margin-bottom: 10px;
+}   
+
+.program:hover .caption{
+    opacity: 1;
+    transition: all 0.3s ease;
+    padding-top: 0;
+}
+
+@media (max-width: 800px) {
+    .programs{
+        flex-direction: column;
+        margin: 60px auto;
+    }
+
+    .program{
+        width: 100%;
+        flex-basis: auto;
+    }
+}

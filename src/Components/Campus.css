@@ -1,0 +1,46 @@
+.campus{
+    margin: 80px auto;
+    width: 90%;
+    text-align: center;
+}
+.gallery{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    gap: 18px;
+}
+
+.gallery img{
+    width: 23%;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.btn{
+    background-color: #304b9f;
+    color: #fff;
+}
+.btn img{
+    width: 26px;
+}
+
+@media (max-width: 800px) {
+    .gallery{
+        flex-wrap: wrap;
+    }
+
+    .gallery img{
+        width: calc(50% - 9px);
+    }
+}
+
+@media (max-width: 520px) {
+    .campus{
+        margin: 60px auto;
+    }
+
+    .gallery img{
+        width: 100%;
+    }
+}
